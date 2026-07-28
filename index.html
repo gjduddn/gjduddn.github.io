@@ -21,16 +21,15 @@
     <div id="map"></div>
 
     <script type="text/javascript" src="https://dapi.kakao.com/v2/maps/sdk.js?appkey=716e7ee3acbbc69ac6e349e016f68ec7&autoload=false"></script>
-    
     <script>
-        // 2. 카카오맵 라이브러리가 완전히 준비된 후에 안전하게 실행되도록 감싸줍니다.
+        // 자바스크립트 파일이 완전히 로드된 후 안전하게 실행하는 코드
         kakao.maps.load(function() {
-            var container = document.getElementById('map'); // 지도를 담을 영역
+            var container = document.getElementById('map'); 
             var options = {
-                center: new kakao.maps.LatLng(33.450701, 126.570667), // 위도, 경도
+                center: new kakao.maps.LatLng(33.450701, 126.570667), // 지도 중심 좌표
                 level: 3 // 확대 레벨
             };
-            var map = new kakao.maps.Map(container, options); // 지도 생성
+            var map = new kakao.maps.Map(container, options); 
         });
     </script>
 </body>
